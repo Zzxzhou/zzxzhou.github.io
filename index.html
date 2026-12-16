@@ -16,7 +16,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,700;1,400;1,700&amp;display=swap" />
-  <link rel="stylesheet" href="assets/css/site.css?v=20261122-profile-alignment" />
+  <link rel="stylesheet" href="assets/css/site.css?v=20261216-research-groups" />
 
   <script>
     window.MathJax = {
@@ -63,57 +63,62 @@
     <section class="home-section" aria-labelledby="research-heading">
       <h2 id="research-heading">Research</h2>
 
-      <article class="research-item" id="beyond-orthogonality" aria-labelledby="beyond-orthogonality-title">
-        <h3 class="research-title" id="beyond-orthogonality-title">Semiparametric Inference with Mismeasured Confounders</h3>
-        <p class="paper-meta">Working Paper</p>
-        <details class="research-abstract" name="research-projects">
-          <summary class="research-abstract-toggle" aria-label="Abstract"><span class="research-abstract-trigger"><span aria-hidden="true">[ </span><span class="research-abstract-label">Abstract</span><span aria-hidden="true"> ]</span></span><span class="research-paper-link"><span aria-hidden="true">[ </span><a href="files/Mismeasured_Confounders.pdf?v=20261206" target="_blank" rel="noopener" aria-label="Paper: Semiparametric Inference with Mismeasured Confounders (PDF, opens in a new tab)">Paper</a><span aria-hidden="true"> ]</span></span></summary>
-          <div class="research-details">
-            <p class="research-description">We study inference on the coefficient of a treatment in a partially linear model in which the confounder is latent and is observed only through repeated noisy measurements. The confounder and the measurement errors are normal, and the two confounding functions belong to Sobolev-type balls, defined by the decay of their Hermite coefficients, with smoothness exponents $\tau_m$ and $\tau_h$. When the error variance $\sigma_n^2$ of the average measurement is bounded, the minimax rate of estimation is $n^{-1/2} + (\sigma_n^2/\log n)^{(\tau_m+\tau_h)/2}$. Root-$n$ consistent estimation, uniformly over the class, is therefore possible if and only if $\sigma_n^2$ is at most of order $\log n/n^{1/(\tau_m+\tau_h)}$. The rate is attained by a ratio of two pairwise-difference U-statistics with a Hermite kernel that inverts the measurement error. The estimator is available in closed form, and its truncation bias is known exactly. When $\sigma_n^2$ is of smaller order than the threshold, the estimator is asymptotically equivalent to the infeasible estimator that observes the confounder, and studentized confidence intervals are uniformly valid. With two or more measurements per unit, these results continue to hold when the error variance is estimated from the within-unit variation of the measurements.</p>
-          </div>
-        </details>
-      </article>
+      <section class="research-group" aria-labelledby="working-papers">
+        <h3 id="working-papers">Working Papers</h3>
 
-      <article class="research-item" id="panel-quantile" aria-labelledby="panel-quantile-title">
-        <h3 class="research-title" id="panel-quantile-title">Panel Quantile Regression with Heterogeneous Slope Coefficients</h3>
-        <p class="paper-meta">with <a href="https://scholar.google.com/citations?hl=zh-CN&amp;user=0fJOqowAAAAJ&amp;view_op=list_works&amp;sortby=pubdate" target="_blank" rel="noopener">Yutao Sun</a> <span aria-hidden="true">·</span> Working Paper</p>
-        <p class="paper-appended-text">In preparation for submission to the <cite>Journal of Econometrics</cite>.</p>
-      </article>
+        <article class="research-item" id="beyond-orthogonality" aria-labelledby="beyond-orthogonality-title">
+          <h4 class="research-title" id="beyond-orthogonality-title">Semiparametric Inference with Mismeasured Confounders</h4>
+          <details class="research-abstract" name="research-projects">
+            <summary class="research-abstract-toggle" aria-label="Abstract"><span class="research-abstract-trigger"><span aria-hidden="true">[ </span><span class="research-abstract-label">Abstract</span><span aria-hidden="true"> ]</span></span><span class="research-paper-link"><span aria-hidden="true">[ </span><a href="files/Mismeasured_Confounders.pdf?v=20261206" target="_blank" rel="noopener" aria-label="Paper: Semiparametric Inference with Mismeasured Confounders (PDF, opens in a new tab)">Paper</a><span aria-hidden="true"> ]</span></span></summary>
+            <div class="research-details">
+              <p class="research-description">We study inference on the coefficient of a treatment in a partially linear model in which the confounder is latent and is observed only through repeated noisy measurements. The confounder and the measurement errors are normal, and the two confounding functions belong to Sobolev-type balls, defined by the decay of their Hermite coefficients, with smoothness exponents $\tau_m$ and $\tau_h$. When the error variance $\sigma_n^2$ of the average measurement is bounded, the minimax rate of estimation is $n^{-1/2} + (\sigma_n^2/\log n)^{(\tau_m+\tau_h)/2}$. Root-$n$ consistent estimation, uniformly over the class, is therefore possible if and only if $\sigma_n^2$ is at most of order $\log n/n^{1/(\tau_m+\tau_h)}$. The rate is attained by a ratio of two pairwise-difference U-statistics with a Hermite kernel that inverts the measurement error. The estimator is available in closed form, and its truncation bias is known exactly. When $\sigma_n^2$ is of smaller order than the threshold, the estimator is asymptotically equivalent to the infeasible estimator that observes the confounder, and studentized confidence intervals are uniformly valid. With two or more measurements per unit, these results continue to hold when the error variance is estimated from the within-unit variation of the measurements.</p>
+            </div>
+          </details>
+        </article>
 
-      <article class="research-item" id="neyman-orthogonality-order" aria-labelledby="neyman-orthogonality-order-title">
-        <h3 class="research-title" id="neyman-orthogonality-order-title">Choosing the Order of Neyman Orthogonality</h3>
-        <p class="paper-meta">Work in Progress</p>
-      </article>
+        <article class="research-item" id="panel-quantile" aria-labelledby="panel-quantile-title">
+          <h4 class="research-title" id="panel-quantile-title">Panel Quantile Regression with Heterogeneous Slope Coefficients</h4>
+          <p class="paper-meta">with <a href="https://scholar.google.com/citations?hl=zh-CN&amp;user=0fJOqowAAAAJ&amp;view_op=list_works&amp;sortby=pubdate" target="_blank" rel="noopener">Yutao Sun</a></p>
+          <p class="paper-appended-text">In preparation for submission to the <cite>Journal of Econometrics</cite>.</p>
+        </article>
 
-      <article class="research-item" id="joint-multitask" aria-labelledby="joint-multitask-title">
-        <h3 class="research-title" id="joint-multitask-title">Meta-Learning Representations with Tensor Structure</h3>
-        <p class="paper-meta">with <a href="https://kanxu526.github.io/" target="_blank" rel="noopener">Kan Xu</a> <span aria-hidden="true">·</span> Work in Progress</p>
-      </article>
+        <article class="research-item" id="polynomial-extrapolation" aria-labelledby="polynomial-extrapolation-title">
+          <h4 class="research-title" id="polynomial-extrapolation-title">Optimal and Adaptive Polynomial Extrapolation under Network Interference</h4>
+          <details class="research-abstract" name="research-projects">
+            <summary class="research-abstract-toggle" aria-label="Abstract"><span class="research-abstract-trigger"><span aria-hidden="true">[ </span><span class="research-abstract-label">Abstract</span><span aria-hidden="true"> ]</span></span></summary>
+            <div class="research-details">
+              <p class="research-description">
+                We estimate the total treatment effect from one staggered Bernoulli rollout on an unknown network.
+                With $T$ post-baseline rounds, we can estimate the effect without bias if the expected average outcome contains at most $T$ prespecified nonconstant powers of the treatment probability.
+                Given bounds on the higher-order Taylor coefficients, the Taylor remainder and the maximum out-degree, we choose a contrast of round means to minimize an upper bound on mean squared error.
+                With the grid, orders and noise bound fixed and the out-degree bound at least two, this contrast attains the minimax rate among all estimators based on individual treatments and outcomes.
+                The rate depends on the largest omitted coefficient bound even when the network is sparse.
+                When the investigator knows only a family of possible bounds, we characterize the cost of adaptation by comparing pairs of specifications.
+                Under Gaussian measurement errors, we establish a central limit theorem for deterministic contrasts and construct confidence intervals that account for extrapolation bias.
+                In a four-round block experiment, moving the interior rounds apart can reduce the maximum mean squared error when the interaction order is unknown, even when it increases the variance of least squares given the order.
+              </p>
+            </div>
+          </details>
+        </article>
+      </section>
 
-      <article class="research-item" id="strategic-beliefs" aria-labelledby="strategic-beliefs-title">
-        <h3 class="research-title" id="strategic-beliefs-title">False Group Reputations and Strategic Performance</h3>
-        <p class="paper-meta">with Qinzhi Zeng <span aria-hidden="true">·</span> Work in Progress</p>
-      </article>
+      <section class="research-group" aria-labelledby="work-in-progress">
+        <h3 id="work-in-progress">Work in Progress</h3>
 
-      <article class="research-item" id="polynomial-extrapolation" aria-labelledby="polynomial-extrapolation-title">
-        <h3 class="research-title" id="polynomial-extrapolation-title">Optimal and Adaptive Polynomial Extrapolation under Network Interference</h3>
-        <p class="paper-meta">Working Paper</p>
-        <details class="research-abstract" name="research-projects">
-          <summary class="research-abstract-toggle" aria-label="Abstract"><span class="research-abstract-trigger"><span aria-hidden="true">[ </span><span class="research-abstract-label">Abstract</span><span aria-hidden="true"> ]</span></span></summary>
-          <div class="research-details">
-            <p class="research-description">
-              We estimate the total treatment effect from one staggered Bernoulli rollout on an unknown network.
-              With $T$ post-baseline rounds, we can estimate the effect without bias if the expected average outcome contains at most $T$ prespecified nonconstant powers of the treatment probability.
-              Given bounds on the higher-order Taylor coefficients, the Taylor remainder and the maximum out-degree, we choose a contrast of round means to minimize an upper bound on mean squared error.
-              With the grid, orders and noise bound fixed and the out-degree bound at least two, this contrast attains the minimax rate among all estimators based on individual treatments and outcomes.
-              The rate depends on the largest omitted coefficient bound even when the network is sparse.
-              When the investigator knows only a family of possible bounds, we characterize the cost of adaptation by comparing pairs of specifications.
-              Under Gaussian measurement errors, we establish a central limit theorem for deterministic contrasts and construct confidence intervals that account for extrapolation bias.
-              In a four-round block experiment, moving the interior rounds apart can reduce the maximum mean squared error when the interaction order is unknown, even when it increases the variance of least squares given the order.
-            </p>
-          </div>
-        </details>
-      </article>
+        <article class="research-item" id="neyman-orthogonality-order" aria-labelledby="neyman-orthogonality-order-title">
+          <h4 class="research-title" id="neyman-orthogonality-order-title">Choosing the Order of Neyman Orthogonality</h4>
+        </article>
+
+        <article class="research-item" id="joint-multitask" aria-labelledby="joint-multitask-title">
+          <h4 class="research-title" id="joint-multitask-title">Meta-Learning Representations with Tensor Structure</h4>
+          <p class="paper-meta">with <a href="https://kanxu526.github.io/" target="_blank" rel="noopener">Kan Xu</a></p>
+        </article>
+
+        <article class="research-item" id="strategic-beliefs" aria-labelledby="strategic-beliefs-title">
+          <h4 class="research-title" id="strategic-beliefs-title">False Group Reputations and Strategic Performance</h4>
+          <p class="paper-meta">with Qinzhi Zeng</p>
+        </article>
+      </section>
     </section>
 
     <section class="home-section" aria-labelledby="notes-heading">
